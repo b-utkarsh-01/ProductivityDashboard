@@ -1,0 +1,365 @@
+@font-face {
+    font-family: aeonik_light;
+    src: url(./font/AeonikTRIAL-Light.otf);
+}
+@font-face{
+    font-family: aeonik;
+    src: url(./font/AeonikTRIAL-Regular.otf);
+}
+@font-face{
+    font-family: aeonik_bold;
+    src: url(./font/AeonikTRIAL-Bold.otf);
+}
+
+:root{
+    --pri: #F8F4E1;
+    --sec: #381c0a;
+    --tri1: #FEBA17;
+    --tri2: #74512D;
+    --red : rgb(211, 37, 37);
+    --green : rgb(26, 202, 26);
+}
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family:  aeonic, Calibri, 'Trebuchet MS', sans-serif;
+    letter-spacing: .1px;
+    color: var(--pri);
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: (var(--sec));
+}
+
+#main{
+    height:100%;
+    width: 100%;
+    background-color: var(--sec);
+}
+
+nav{
+    position: fixed;
+    width: 100%;
+    height: 30px;
+    background-color: var(--tri1);
+}
+
+/* section.allElement iss ka matlab hua uss section ko target karo jiss ki class .allElemnt hai
+aur 
+section .allElement iss ka matlab hua section ke andar .allElement ko target karo */
+section.allElement{
+    height: fit-content;
+    width: 100%;
+    padding: 40px;
+    padding-top: 80px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 40px;
+    background-color: var(--sec);
+    position: absolute;
+}
+
+.elem{
+    background-color:#FEBA17;
+    border-radius: 20px;
+    height: 260px;
+    width: 220px;
+    overflow: hidden;
+    position: relative;
+    transition: all ease-in 0.2s;
+    cursor: pointer;
+    box-shadow: 5px 10px 10px rgba(26, 25, 25, 0.5);
+}
+
+.elem img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    overflow: hidden;
+}
+
+.elem h2{
+    position: absolute;
+    right: 5%;
+    bottom: 4%;
+    font-weight: 500;
+    font-size: 25px;    
+}
+
+.elem:active{
+    scale: 0.97;
+}
+
+.fullElem{
+    height: 100%;
+    width: 100%;
+    background-color: #381c0a;
+    padding: 40px;
+    display: none;
+    position: absolute;
+}
+
+.back{
+    position: absolute;
+    right: 5%;
+    background-color: var(--red);
+    padding: 15px 20px;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: all ease-in 0.4s;
+    cursor: pointer;
+}
+
+.back:active{
+    scale: 0.7;
+}
+
+/* ------------------------------------------------------------------------------------------------------------ */
+
+
+.to-do-list-fullpage h2{
+    font-size: 65px;
+}
+
+.to-do-list-fullpage .todo-container{
+    height: 80%;
+    width: 100%;
+    margin-top: 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.to-do-list-fullpage .todo-container .addTask{
+    height: 100%;
+    width: 32%;
+    background-color: var(--tri2);
+    border-radius: 20px;
+    text-transform: capitalize;
+    
+}
+
+.to-do-list-fullpage .todo-container .allTask{
+    height: 100%;
+    width: 65%;
+    background-color: var(--tri2);
+    border-radius: 20px;
+    position: relative;
+}
+
+/* .to-do-list-fullpage .todo-container .allTask .task:hover::after{
+    position:absolute;
+    content:"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis corrupti beatae fugiat veritatis nam excepturi est sit, numquam architecto! Laboriosam pariatur libero nemo in voluptatum, similique placeat aliquam cum ipsam non veritatis dolor ea. Esse, provident? Nisi, provident! Commodi autem provident tempora molestiae. Quod possimus enim labore suscipit, facere numquam incidunt ex minima et quas non tempore dolore quae sed nobis ea doloremque consequatur omnis eos vel reprehenderit id officiis praesentium. Error quasi repellendus dolores qui aut ratione inventore unde quam. Beatae molestias ad expedita at perspiciatis accusantium quo sapiente nam fugiat iusto soluta commodi, iste debitis accusamus dolore alias";
+    background-color: var(--tri2);
+    top: 1%;
+    width:50%;
+    text-align: justify;
+    padding: 5px;
+    border: 1px solid var(--sec) ;
+    border-radius: 10px;
+} */
+.to-do-list-fullpage .todo-container .addTask form{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 3%;
+}
+
+.to-do-list-fullpage .todo-container .addTask form input#task-input{
+    padding: 15px 25px;
+    width: 100%;
+    background-color: var(--sec);
+    font-size: 24px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    color: var(--pri);
+    text-transform: capitalize;
+    margin-bottom: 2%;
+}
+
+.to-do-list-fullpage .todo-container .addTask form textarea{
+    padding: 15px 25px;
+    width: 100%;
+    background-color: var(--sec);
+    font-size: 24px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    color: var(--pri);
+    text-transform: capitalize;
+    margin-bottom: 1%;
+}
+
+.to-do-list-fullpage .todo-container .addTask form button{
+    padding: 10px 25px;
+    width: 100%;
+    background-color: var(--tri1);
+    font-size: 24px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    color: var(--sec);
+    text-transform: capitalize;
+    font-weight: 700;
+    transition: all ease-in .1s;
+}
+
+.to-do-list-fullpage .todo-container .addTask form button:active{
+    scale: 0.92;
+}
+
+.to-do-list-fullpage .todo-container .allTask {
+    height: 100%;
+    width: 65%;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2%;
+    overflow: auto;
+}
+
+.to-do-list-fullpage .todo-container .allTask .task{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    background-color: var(--pri);
+    padding: 20px 30px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.to-do-list-fullpage .todo-container .allTask h5{
+    font-size: 30px;
+    text-transform: capitalize;
+    font-weight: 400;
+    color: var(--sec);
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.todo-container .allTask h5 span{
+    font-size: 11px;
+    padding: 4px 6px;
+    border-radius: 50px;
+    background-color: var(--red);
+}
+.todo-container .allTask h5 span.true{
+    opacity: 1;
+}
+.todo-container .allTask h5 span.false{
+    opacity: 0;
+}
+
+.to-do-list-fullpage .todo-container .allTask button{
+    background-color: var(--green);
+    padding: 10px 15px;
+    font-size: 18px;
+    color: var(--pri);
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    text-transform: capitalize;
+    transition: all ease-in 0.1s;
+}
+.to-do-list-fullpage .todo-container .allTask button:active{
+    scale: 0.9;
+}
+
+.addTask form .mark-imp{
+    display: flex;
+    width: 100%;
+    gap: 5%;
+    padding: 10px 4px;
+    margin-bottom: 7px;
+}
+
+.addTask form .mark-imp input{
+    scale: 1.6;
+    margin-left: 4px;
+}
+
+.addTask form .mark-imp label{
+    font-size: 20px;
+}
+
+/* ------------------------------------------------------------------------------ */
+
+.daily-planner-fullpage h1{
+    font-size: 55px;
+    text-transform: capitalize;
+}
+
+.day-planner{
+    height: 72%;
+    width: 100%;
+    background-color: var(--tri2);
+    margin-top: 1.5rem;
+    border-radius: 20px;
+    display: flex;
+    padding: 20px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    overflow: auto;
+    margin-bottom: 30px;
+}
+
+.day-planner .day-planner-time{
+    width: 49%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-bottom: 15px;
+}
+.day-planner .day-planner-time p span{
+    position: absolute;
+    left: 1.5%;
+    top: 10%;
+    font-size: 17px;  
+    color: var(--tri1);
+}
+.day-planner .day-planner-time input{
+    text-transform: capitalize;
+    padding: 20px 40px;
+    background-color: var(--sec);
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    
+    font-size: 1.5rem;
+    width: 100%;
+    padding-top: 30px;
+}
+
+.daily-planner-fullpage .clear{
+    width: 100%;
+    padding: 20px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.daily-planner-fullpage .clear button{
+    background-color: var(--tri2);
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 1.3rem;
+    border: none;
+    text-transform: capitalize;
+    transition: all ease-in 0.3s;
+}
+
+.daily-planner-fullpage .clear button:active{
+    scale: 0.8;
+}
